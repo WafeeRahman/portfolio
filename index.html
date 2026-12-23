@@ -25,12 +25,13 @@
   --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; overflow-x: clip; }
 body {
   background: var(--black);
   color: var(--white);
   font-family: var(--font-body);
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -547,6 +548,17 @@ footer {
 
         <div class="exp-card rv">
           <div class="exp-row">
+            <span class="exp-title">Software Engineering Intern, Infrastructure</span>
+            <span class="exp-date">Summer 2027</span>
+          </div>
+          <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/meta_logo.jpg" alt="Meta logo">Meta · Seattle, WA</div>
+          <ul class="exp-bullets">
+            <li>Incoming: Joining Meta's Infrastructure organization as a Software Engineering Intern for Summer 2027</li>
+          </ul>
+        </div>
+
+        <div class="exp-card rv">
+          <div class="exp-row">
             <span class="exp-title">Software Engineer Intern</span>
             <span class="exp-date">Sep 2026 — Present</span>
           </div>
@@ -563,7 +575,7 @@ footer {
             <span class="exp-title">Software Engineer Intern</span>
             <span class="exp-date">Jan 2026 — May 2026</span>
           </div>
-          <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/microsoft_logo.jpg" alt="Microsoft logo">Microsoft, Xbox Game Studios · Toronto, ON</div>
+          <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/microsoft_logo.jpg" alt="Microsoft logo">Microsoft, Xbox Game Studios · Vancouver, BC</div>
           <ul class="exp-bullets">
             <li>Contributed to the architecture and development of Activision’s Inventory Management and Loadout Service APIs, implementing token-scoped authentication and 10+ production schema mappings for live-service game features</li>
             <li>Designed Protobuf schemas and engineered an event pipeline through Kafka into Databricks, enabling observability for item deletion events across 15M+ API requests yearly</li>
