@@ -560,20 +560,25 @@ footer {
         <div class="exp-card rv">
           <div class="exp-row">
             <span class="exp-title">Software Engineer Intern</span>
-            <span class="exp-date">Sep 2026 — Present</span>
+            <span class="exp-date">Sep 2026 - Present</span>
           </div>
           <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/terminal_logo.jpg" alt="Terminal logo">Terminal (Y Combinator S23) · Toronto, ON</div>
-          <p style="font-size:0.88rem;color:var(--white-dim);font-weight:300;font-style:italic;margin-bottom:18px;">Series A startup — building distributed data ingestion infrastructure for a high-scale telematics API using Python, Spring Boot, and AWS serverless.</p>
+          <p style="font-size:0.88rem;color:var(--white-dim);font-weight:300;font-style:italic;margin-bottom:18px;">Series A startup building distributed data ingestion infrastructure for a high-scale telematics API using Python, Spring Boot, and AWS serverless.</p>
           <ul class="exp-bullets">
             <li>Built a cancel API in Spring Boot that stops Temporal workflows and their AWS EMR Serverless Spark jobs together, eliminating orphaned jobs that ran up to 5 hours</li>
             <li>Enabled ad-hoc SQL joins across 22+ Aurora Postgres and Apache Doris tables by deploying AWS Athena federated connectors with Pulumi</li>
+            <li>Ported LangGraph data quality agents from Apache Doris to AWS Athena and fixed the adjudication step, cutting tokens per verdict by 95% and load testing 6,675 queries with 0 failures</li>
+            <li>Built a read-only backtest that replays past data quality failures through the investigation workflow, reporting precision per check and projected Slack alert volume before a check or stage is turned on</li>
+            <li>Added outage deduplication and priority handling to agent investigations, posting one Slack alert per outage instead of one per table per day</li>
+            <li>Moved hand-made Datadog monitors for EMR Serverless, Kinesis CDC streams, load balancers and ECS services into Pulumi infrastructure as code across dev, staging and prod</li>
+            <li>Routed DynamoDB Streams reads in a Flink ingestion job through a VPC endpoint, keeping CDC traffic inside the VPC instead of going through NAT gateways</li>
           </ul>
         </div>
 
         <div class="exp-card rv">
           <div class="exp-row">
             <span class="exp-title">Software Engineer Intern</span>
-            <span class="exp-date">Jan 2026 — May 2026</span>
+            <span class="exp-date">Jan 2026 - May 2026</span>
           </div>
           <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/microsoft_logo.jpg" alt="Microsoft logo">Microsoft, Xbox Game Studios · Vancouver, BC</div>
           <ul class="exp-bullets">
@@ -590,7 +595,7 @@ footer {
         <div class="exp-card rv">
           <div class="exp-row">
             <span class="exp-title">Software Developer Intern</span>
-            <span class="exp-date">May 2025 — Aug 2025</span>
+            <span class="exp-date">May 2025 - Aug 2025</span>
           </div>
           <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/TDSLogo.jpg" alt="TD logo">TD Securities - Process Innovation & Data Analytics · Toronto, ON</div>
           <ul class="exp-bullets">
@@ -605,7 +610,7 @@ footer {
         <div class="exp-card rv">
           <div class="exp-row">
             <span class="exp-title">Product Analyst Intern - Digitization Automation Workflow (DAW)</span>
-            <span class="exp-date">Sep 2024 — Apr 2025</span>
+            <span class="exp-date">Sep 2024 - Apr 2025</span>
           </div>
           <div class="exp-company"><img class="company-logo" src="https://raw.githubusercontent.com/WafeeRahman/portfolio/refs/heads/main/assets/td_insurance_logo.jpg">TD Insurance - Digitization Automation Workflow (DAW) · Toronto, ON</div>
           <ul class="exp-bullets">
@@ -721,7 +726,7 @@ footer {
           <div class="award-year">2024</div>
           <div class="award-name">TD Securities Bridging the Gap Scholarship</div>
           <div class="award-issuer">Issued by TD Securities · Aug 2024</div>
-          <p class="award-desc">"In recognition of being awarded the Bridging the Gap scholarship by TD Securities. This scholarship is awarded in acknowledgment of Wafee's outstanding academic achievements and potential, and in support of his continued educational endeavours at Toronto Metropolitan University." — Tim Wiggan, President and CEO</p>
+          <p class="award-desc">"In recognition of being awarded the Bridging the Gap scholarship by TD Securities. This scholarship is awarded in acknowledgment of Wafee's outstanding academic achievements and potential, and in support of his continued educational endeavours at Toronto Metropolitan University." - Tim Wiggan, President and CEO</p>
         </div>
         <div class="award-card rv">
           <div class="award-year">2023</div>
@@ -736,12 +741,12 @@ footer {
         </div>
         <div class="award-card rv">
           <div class="award-year">2023 · 2024</div>
-          <div class="award-name">Faculty of Science — Dean's List</div>
+          <div class="award-name">Faculty of Science - Dean's List</div>
           <div class="award-issuer">Toronto Metropolitan University · Jun 2023</div>
         </div>
         <div class="award-card rv">
           <div class="award-year">2022</div>
-          <div class="award-name">IIOD — William R. McMurtry Memorial Anti-Racism Scholarship</div>
+          <div class="award-name">IIOD - William R. McMurtry Memorial Anti-Racism Scholarship</div>
           <div class="award-issuer">Issued by Scadding Court Community Centre, Toronto Community Housing, Blaney McMurtry LLP · Sep 2022</div>
           <p class="award-desc">The IIOD scholarship is awarded to those who demonstrate strong contribution to their communities in promoting diversity, equity and anti-racism dialogue.</p>
         </div>
@@ -779,7 +784,7 @@ footer {
         </div>
       </div>
       <div class="creative-page" id="sub-film">
-        <div class="coming-soon">Film — Coming Soon</div>
+        <div class="coming-soon">Film - Coming Soon</div>
       </div>
       <div class="creative-page" id="sub-charitable">
         <div class="involvement-section">
